@@ -1,4 +1,6 @@
 Welcome to the NW_Termproject_crossword wiki!
+
+
 1.Motivation
   Joyful learning way for students who study software 
    (-Evaluate the ability of software and enhance the ability-
@@ -14,6 +16,7 @@ Welcome to the NW_Termproject_crossword wiki!
 
 3.Game components
      1). Map
+
          The map is divided into a time attack map and a turn map.    
                
               (1) time attack map
