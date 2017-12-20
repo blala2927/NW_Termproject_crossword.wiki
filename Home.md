@@ -8,6 +8,8 @@ Welcome to the NW_Termproject_crossword wiki!
  
   Let's have a fun crossword to prepare for a **job interview.**
   
+
+
 2. Main Goals 
 
 Combine education and entertainment elements to improve your grades and prepare for employment.
@@ -15,14 +17,18 @@ Combine education and entertainment elements to improve your grades and prepare 
 
 3.key Features
 
+
 -Target: Software Majors
 -Subject of Crossword :Network
 -Advantages: Grade improvement, job preparation
 
+
 4.Game rules
+
 
 -The user can enter up to 4 people.
 -Items given to the user are given randomly to the person who completed the problem earlier than the set time.
+
 
 5.Game components
 
@@ -52,19 +58,25 @@ Combine education and entertainment elements to improve your grades and prepare 
 
 
 6.Screen Layout
-  1)로그인
+
+
+  1)login
+
 
 
 
 
  
-  2)방만들기
+  2)Create a room
 
 
 
 
 
-  3)게임화면
+
+  3)Game screen
+
+
 
 
 
@@ -75,6 +87,7 @@ Combine education and entertainment elements to improve your grades and prepare 
 
 7: Language used:
 
+
 -socket programming(JAVA)/database(MYSQL)
 -Structured Jason
 -Github( cooperation&management a program)
@@ -83,6 +96,7 @@ Combine education and entertainment elements to improve your grades and prepare 
 
 
 8. Role
+
 
 Server :Jin-yong Kim,  Ki-hoon Ahn
 
