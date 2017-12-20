@@ -63,7 +63,9 @@ Combine education and entertainment elements to improve your grades and prepare 
 
 
 -socket programming(JAVA)/database(MYSQL)
+
 -Structured Jason
+
 -Github( cooperation&management a program)
 
 
