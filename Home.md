@@ -57,35 +57,9 @@ Combine education and entertainment elements to improve your grades and prepare 
              (3) Snatch Time: Items that take the time of the opponent and interfere with the opponent
 
 
-6.Screen Layout
 
 
-  1)login
-
-
-
-
-
- 
-  2)Create a room
-
-
-
-
-
-
-  3)Game screen
-
-
-
-
-
-
-
-
-
-
-7: Language used:
+6: Language used:
 
 
 -socket programming(JAVA)/database(MYSQL)
@@ -95,7 +69,7 @@ Combine education and entertainment elements to improve your grades and prepare 
 
 
 
-8. Role
+7. Role
 
 
 Server :Jin-yong Kim,  Ki-hoon Ahn
