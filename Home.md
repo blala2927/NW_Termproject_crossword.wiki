@@ -5,17 +5,26 @@ Welcome to the NW_Termproject_crossword wiki!
 
   Joyful learning way for students who study software 
    (-Evaluate the ability of software and enhance the ability-
+ 
+  Let's have a fun crossword to prepare for a **job interview.**
+  
+2. Main Goals 
+
+Combine education and entertainment elements to improve your grades and prepare for employment.
 
 
+3.key Features
 
-2.Game rules
+-Target: Software Majors
+-Subject of Crossword :Network
+-Advantages: Grade improvement, job preparation
+
+4.Game rules
 
 -The user can enter up to 4 people.
 -Items given to the user are given randomly to the person who completed the problem earlier than the set time.
 
-
-
-3.Game components
+5.Game components
 
      1). Map
 
@@ -42,18 +51,39 @@ Welcome to the NW_Termproject_crossword wiki!
              (3) Snatch Time: Items that take the time of the opponent and interfere with the opponent
 
 
-
-
-4: Language used:
-
-                 mysql and java
+6.Screen Layout
+  1)로그인
 
 
 
 
-5. Role
+ 
+  2)방만들기
+
+
+
+
+
+  3)게임화면
+
+
+
+
+
+
+
+
+7: Language used:
+
+-socket programming(JAVA)/database(MYSQL)
+-Structured Jason
+-Github( cooperation&management a program)
+
+
+
+
+8. Role
 
 Server :Jin-yong Kim,  Ki-hoon Ahn
 
 Map & gui: YeahJun Lee, A-Reum Jeon
-
